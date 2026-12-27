@@ -22,7 +22,7 @@ SHA-256 of the two files:
 fd7eb4c3666ebacad11a17584eba75388e536697e9a56e3daddf16fe6042d921  code_patched.bin
 ```
 
-The player's own source: [EasyRPG Player 0.8.1.1](https://github.com/EasyRPG/Player/tree/0.8.1.1), [liblcf 0.8.1](https://github.com/EasyRPG/liblcf/tree/0.8.1) and the [build scripts](https://github.com/EasyRPG/buildscripts). A copy of the first two is attached to the release.
+The player's own source: [EasyRPG Player 0.8.1.1](https://github.com/EasyRPG/Player/tree/0.8.1.1), [liblcf 0.8.1](https://github.com/EasyRPG/liblcf/tree/0.8.1) and the [build scripts](https://github.com/EasyRPG/buildscripts). A copy of the first two is in `easyrpg-0.8.1.1-source.zip`.
 
 ## Licence
 
