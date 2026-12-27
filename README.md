@@ -41,6 +41,8 @@ If the camera won't pick it up, make the code bigger, turn the screen brightness
 
 To update, install the newer version over the old one either way. Your saves stay.
 
+To check your download, the SHA-256 of `MusicBox.cia` should be `7e1e49a6ab536131460a65070d9330e66eb924115ccc082d3c158479860c13f4`.
+
 ## Controls
 
 | Button | What it does |
